@@ -366,7 +366,7 @@
 
 ## android 
 
-- [beppe2880/opencode-mobile](https://github.com/beppe2880/opencode-mobile) - Unofficial native Android client for OpenCode V2
+- [beppe2880/opencode-mobile](https://github.com/beppe2880/opencode-mobile) - OpenCode in your pocket. Community-built for Android and iOS.
 - [google/artemis](https://github.com/google/artemis) - ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity,
 - [anugotta/ServalDesk](https://github.com/anugotta/ServalDesk) - ServalDesk turns your Android phone into a real Linux desktop, and can optionally act as your home screen so boot and Home open XFCE directly. Standalone APK with embedded X11, or classic Termux + TUR
 - [Apps2Samsung/Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung) - One-click app installer for Samsung TVs, projectors and smart monitors (Tizen) -Jellyfin, Moonlight, and the whole community catalog.
@@ -433,7 +433,7 @@
 
 ## android-app 
 
-- [beppe2880/opencode-mobile](https://github.com/beppe2880/opencode-mobile) - Unofficial native Android client for OpenCode V2
+- [beppe2880/opencode-mobile](https://github.com/beppe2880/opencode-mobile) - OpenCode in your pocket. Community-built for Android and iOS.
 - [Apps2Samsung/Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung) - One-click app installer for Samsung TVs, projectors and smart monitors (Tizen) -Jellyfin, Moonlight, and the whole community catalog.
 - [tortuvshin/open-apps](https://github.com/tortuvshin/open-apps) - A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn from production apps and find projects worth contributing to.
 - [nisrulz/app-privacy-policy-generator](https://github.com/nisrulz/app-privacy-policy-generator) - Generate a customized Privacy Policy and Terms of Use document for your mobile apps
@@ -1271,7 +1271,7 @@
 
 ## jetpack-compose 
 
-- [beppe2880/opencode-mobile](https://github.com/beppe2880/opencode-mobile) - Unofficial native Android client for OpenCode V2
+- [beppe2880/opencode-mobile](https://github.com/beppe2880/opencode-mobile) - OpenCode in your pocket. Community-built for Android and iOS.
 - [ReVanced/revanced-manager](https://github.com/ReVanced/revanced-manager) - 💊 Application to use ReVanced on Android
 
 ## jquery 
@@ -1296,7 +1296,7 @@
 
 ## kotlin 
 
-- [beppe2880/opencode-mobile](https://github.com/beppe2880/opencode-mobile) - Unofficial native Android client for OpenCode V2
+- [beppe2880/opencode-mobile](https://github.com/beppe2880/opencode-mobile) - OpenCode in your pocket. Community-built for Android and iOS.
 - [tortuvshin/open-apps](https://github.com/tortuvshin/open-apps) - A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn from production apps and find projects worth contributing to.
 
 ## kubernetes 
@@ -1341,7 +1341,7 @@
 - [Panther92/VoidStation](https://github.com/Panther92/VoidStation) - A Void Linux based Distro for multimedia purposes on TVs and Home Theatres
 - [robzilla1738/muse-desktop](https://github.com/robzilla1738/muse-desktop) - Unofficial macOS, Windows, and Linux desktop companion for Muse Code by Robert Courson. Real CLI sessions, voice input, and five themes. Not affiliated with Meta.
 - [Apps2Samsung/Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung) - One-click app installer for Samsung TVs, projectors and smart monitors (Tizen) -Jellyfin, Moonlight, and the whole community catalog.
-- [xnderv/nouveau-fix](https://github.com/xnderv/nouveau-fix) - Automatic clock changes (reclocking) for NVIDIA Fermi GPUs in nouveau — GeForce 400/500 and many 600/700 and mobile parts (GF100–GF119), computed from each card's own VBIOS, with an in-driver load gov
+- [xnderv/nouveau-fix](https://github.com/xnderv/nouveau-fix) - Experimental Nouveau driver for NVIDIA Fermi on Linux. Automatic GPU core and memory reclocking with DDR3 and GDDR5 script generation from the card’s VBIOS. GeForce and Quadro hardware testers wanted.
 - [opensec-git/Pi-Bolt](https://github.com/opensec-git/Pi-Bolt) - ⚡ Pi, the coding agent, compiled ahead of time to one native executable. 10× faster to start, 7× less CPU and 4.5× less memory than Pi on Node. Linux, macOS, Windows, ARM64 and Android (Termux).
 - [xtool-org/xtool](https://github.com/xtool-org/xtool) - Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
@@ -1706,7 +1706,7 @@
 - [browser-use/video-use](https://github.com/browser-use/video-use) - Edit videos with coding agents
 - [OpenCloudGaming/OpenNOW](https://github.com/OpenCloudGaming/OpenNOW) - Custom GeForce Now Client Named OpenNOW
 - [NewPipeX/NewPipeX](https://github.com/NewPipeX/NewPipeX) - NewPipe, eXtended!
-- [Anil-matcha/awesome-ai-video-models](https://github.com/Anil-matcha/awesome-ai-video-models) - AI video generation model comparison: Seedance, Wan, and MiniMax Hailuo, including uncensored and Spicy routes by API, price, speed, and capability. Seedance 3.0 API & Spicy updates.
+- [Anil-matcha/awesome-ai-video-models](https://github.com/Anil-matcha/awesome-ai-video-models) - AI video generation model comparison: Seedance, Wan, and MiniMax Hailuo, including uncensored and Spicy routes by API, price, speed, and capability. Seedance 2.6 API & Seedance 3.0 updates.
 - [DevCoreXOfficial/core-termux](https://github.com/DevCoreXOfficial/core-termux) - Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation, and developer tools.
 - [Hope2333/opencode-termux](https://github.com/Hope2333/opencode-termux) - OpenCode on Termux: native bionic builds (v2 mainline) + v1 maintenance line
 - [dart-lang/skills](https://github.com/dart-lang/skills) - 
