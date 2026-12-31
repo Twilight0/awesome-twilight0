@@ -220,6 +220,7 @@
 - [userscript](#userscript)
 - [vibe-coding](#vibe-coding)
 - [video](#video)
+- [video-generation](#video-generation)
 - [visual-studio-code](#visual-studio-code)
 - [vpn](#vpn)
 - [vscode](#vscode)
@@ -1714,7 +1715,6 @@
 - [cporter202/google-maps-scraping-apis](https://github.com/cporter202/google-maps-scraping-apis) - A powerhouse collection of Google Maps scraping APIs you can start using immediately to build local lead lists, monitor reviews, and power location intelligence. One of the most valuable Maps data lis
 - [ODAncona/code2prompt-mcp](https://github.com/ODAncona/code2prompt-mcp) - 
 - [Lorquas/repomesh](https://github.com/Lorquas/repomesh) - MCP server that builds per-repo code graphs and cross-repo dependency mesh for AI-assisted development
-- [guiodic/kwin-x11](https://github.com/guiodic/kwin-x11) - Easy to use, but flexible, X Window Manager
 - [amoebaOfDoom/subversion](https://github.com/amoebaOfDoom/subversion) - Super Metroid: Subversion
 - [cporter202/social-media-scraping-apis](https://github.com/cporter202/social-media-scraping-apis) - A curated collection of social media scraping APIs and tools for Instagram, LinkedIn, Twitter/X, TikTok, YouTube, Facebook, and more. Extract posts, profiles, videos, comments, and engagement metrics.
 - [cporter202/video-scraping-apis](https://github.com/cporter202/video-scraping-apis) - A collection of APIs for scraping video metadata, engagement stats, and public video data across multiple platforms.
@@ -1737,7 +1737,6 @@
 - [browser-use/video-use](https://github.com/browser-use/video-use) - Edit videos with coding agents
 - [OpenCloudGaming/OpenNOW](https://github.com/OpenCloudGaming/OpenNOW) - Custom GeForce Now Client Named OpenNOW
 - [NewPipeX/NewPipeX](https://github.com/NewPipeX/NewPipeX) - NewPipe, eXtended!
-- [Anil-matcha/awesome-ai-video-models](https://github.com/Anil-matcha/awesome-ai-video-models) - AI video generation model comparison: Seedance, Wan, and MiniMax Hailuo, including uncensored and Spicy routes by API, price, speed, and capability. Seedance 2.6 API & Seedance 3.0 updates.
 - [DevCoreXOfficial/core-termux](https://github.com/DevCoreXOfficial/core-termux) - Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation, and developer tools.
 - [Hope2333/opencode-termux](https://github.com/Hope2333/opencode-termux) - OpenCode on Termux: native bionic builds (v2 mainline) + v1 maintenance line
 - [dart-lang/skills](https://github.com/dart-lang/skills) - 
@@ -2551,6 +2550,11 @@
 - [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) - An Open Source YouTube app for privacy
 - [MrS0m30n3/youtube-dl-gui](https://github.com/MrS0m30n3/youtube-dl-gui) - A cross platform front-end GUI of the popular youtube-dl written in wxPython.
 - [Rudloff/alltube](https://github.com/Rudloff/alltube) - Web GUI for youtube-dl
+
+## video-generation 
+
+- [Anil-matcha/awesome-ai-video-models](https://github.com/Anil-matcha/awesome-ai-video-models) - AI video generation model comparison: Seedance, Wan, and MiniMax Hailuo, including uncensored and Spicy routes by API, price, speed, and capability. Seedance 2.6 API & Seedance 3.0 updates.
+- [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) - Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 | Agent-driven, open-source AI video creation workspace
 
 ## visual-studio-code 
 
